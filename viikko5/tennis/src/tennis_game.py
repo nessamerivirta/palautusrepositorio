@@ -45,14 +45,9 @@ class TennisGame:
         
     def get_normal_score(self):
         score = ""
-        present_score = 0
-    
-        for i in range(1, 3):
-            if i == 1:
-                present_score = self.player1_score
-            else:
+        for index, present_score in enumerate((self.player1_score, self.player2_score)):
+            if index > 0:
                 score = score + "-"
-                present_score = self.player2_score
 
             if present_score == 0:
                 score = score + "Love"
