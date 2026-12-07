@@ -8,7 +8,7 @@ def main():
     stats = Statistics(reader)
 
     matcher = And(
-        Not(HasAtLeast(2, "goals")),
+        HasFewerThan(2, "goals"),
         PlaysIn("NYR")
     )
 
